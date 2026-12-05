@@ -2,6 +2,8 @@
 
 A content-based fashion product recommender. Pick a product (or upload your own photo) and the app shows the 5 most similar products.
 
+**Live demo:** https://fashion-recommender-kazim-sutoglu.streamlit.app/
+
 ## How it works
 
 1. A pre-trained **ResNet50** (ImageNet weights, no top layer) turns every product image into a 2048-number feature vector.
